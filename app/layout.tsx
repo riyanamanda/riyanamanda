@@ -1,4 +1,3 @@
-import { ThemeProvider } from '@/components/theme-provider';
 import { cn } from '@/lib/utils';
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
@@ -74,8 +73,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     return (
         <html
             lang='en'
-            suppressHydrationWarning
             className={cn(
+                'dark',
                 'h-full',
                 'antialiased',
                 geistSans.variable,
@@ -83,13 +82,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 'font-sans'
             )}>
             <body className='min-h-full flex flex-col bg-background text-foreground antialiased'>
-                <ThemeProvider
-                    attribute='class'
-                    defaultTheme='dark'
-                    enableSystem
-                    disableTransitionOnChange>
-                    {children}
-                </ThemeProvider>
+                {children}
             </body>
         </html>
     );

@@ -6,7 +6,7 @@ import Image from 'next/image';
 export default function Project() {
     return (
         <section id='project' className='scroll-mt-20'>
-            <h2 className='scroll-m-20 border-b pb-2 text-2xl font-semibold tracking-tight first:mt-0'>
+            <h2 className='scroll-m-20 border-b pb-2 text-2xl font-semibold tracking-tight text-foreground first:mt-0'>
                 Featured Project
             </h2>
 
@@ -27,7 +27,7 @@ export default function Project() {
                             />
                         </div>
                         <div className='sm:col-span-5 space-y-2'>
-                            <div className='text-xs font-mono font-medium uppercase text-muted-foreground/70'>
+                            <div className='text-xs font-mono font-medium uppercase text-muted-foreground'>
                                 {pro.period}
                             </div>
                             <h3 className='font-semibold text-foreground text-base group-hover:text-primary transition-colors flex items-center justify-between'>
@@ -44,7 +44,7 @@ export default function Project() {
                             </p>
                             <div className='flex flex-wrap gap-1.5 pt-1'>
                                 {pro.technologies.map((tech) => (
-                                    <Badge key={tech} variant='primary'>
+                                    <Badge key={tech} variant='tech'>
                                         {tech}
                                     </Badge>
                                 ))}

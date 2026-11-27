@@ -1,6 +1,6 @@
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { portfolio } from '@/data/portfolio';
-import { IconMapPin, IconMenu2 } from '@tabler/icons-react';
+import { IconArrowUpRight, IconMapPin, IconMenu2 } from '@tabler/icons-react';
 import { Badge } from '../ui/badge';
 
 export default function Header() {
@@ -68,6 +68,11 @@ export default function Header() {
                                         className='hover:text-foreground transition-colors'>
                                         <span className='text-primary font-semibold mr-2'>04.</span>{' '}
                                         Journal
+                                        <IconArrowUpRight
+                                            size={14}
+                                            aria-hidden
+                                            className='inline-block ml-1 align-middle'
+                                        />
                                     </a>
                                 </nav>
                             </SheetContent>
@@ -81,7 +86,7 @@ export default function Header() {
                     </h2>
                     <div className='flex flex-wrap gap-2'>
                         {portfolio.stacks.map((stack) => (
-                            <Badge key={stack} variant='primary'>
+                            <Badge key={stack} variant='tech'>
                                 {stack}
                             </Badge>
                         ))}
@@ -122,6 +127,7 @@ export default function Header() {
                         <span className='tracking-wider uppercase group-hover:underline underline-offset-4 decoration-primary/50'>
                             Journal
                         </span>
+                        <IconArrowUpRight size={14} aria-hidden className='-ml-1' />
                     </a>
                 </nav>
             </div>

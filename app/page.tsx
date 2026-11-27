@@ -5,7 +5,7 @@ import Project from './_components/project';
 
 export default function Home() {
     return (
-        <main className='bg-background text-foreground min-h-screen selection:bg-primary/20 selection:text-primary'>
+        <main className='text-foreground min-h-screen selection:bg-primary/20 selection:text-primary'>
             <div className='max-w-7xl mx-auto w-full py-10 sm:py-16 md:py-20 px-6 sm:px-8 md:px-12'>
                 <div className='flex flex-col md:flex-row justify-between gap-12 lg:gap-16 items-start'>
                     <Header />
@@ -16,7 +16,7 @@ export default function Home() {
                         <Project />
 
                         <section className='space-y-6 scroll-mt-20 pb-10 md:pb-0'>
-                            <blockquote className='mt-6 border-l-2 border-destructive/50 pl-4 italic text-sm font-medium text-muted-foreground/90 bg-destructive/10'>
+                            <blockquote className='mt-6 border-l-2 border-primary/60 pl-4 italic text-sm font-medium text-muted-foreground'>
                                 &ldquo;If you feel tired of studying, be prepared to accept the
                                 bitterness of ignorance.&rdquo;
                             </blockquote>
