@@ -3,34 +3,31 @@ export default function About() {
         <section id='about' className='space-y-4 text-sm leading-relaxed scroll-mt-20'>
             <p>
                 Hi there! I&apos;m a{' '}
-                <strong className='font-semibold text-foreground'>
-                    Fullstack Software Engineer
-                </strong>{' '}
-                with a primary focus on Backend Development and{' '}
-                <strong className='font-semibold text-foreground'>5+ years</strong> of experience
-                building production web applications. My core stack includes{' '}
+                <strong className='font-semibold text-foreground'>Fullstack Engineer</strong> with a
+                backend focus and <strong className='font-semibold text-foreground'>6+ years</strong>{' '}
+                of experience building and running production web systems. My core stack is{' '}
                 <span className='font-medium text-foreground'>Go</span> and{' '}
-                <span className='font-medium text-foreground'>Java (Spring Boot)</span>, backed by
-                solid frontend capabilities in{' '}
-                <span className='font-medium text-foreground'>React</span> and{' '}
-                <span className='font-medium text-foreground'>TypeScript</span>.
+                <span className='font-medium text-foreground'>Java (Spring Boot)</span> on the backend,
+                with <span className='font-medium text-foreground'>React</span> and{' '}
+                <span className='font-medium text-foreground'>TypeScript</span> on the frontend.
             </p>
             <p>
-                Specialized in designing and building{' '}
-                <span className='font-medium text-foreground'>REST APIs</span>, implementing modular
-                and clean architectures, and integrating systems end-to-end. Strong foundation in
-                monolithic systems and evolving towards{' '}
+                I&apos;m currently the sole engineer for a regional hospital&apos;s applications and
+                servers: a{' '}
+                <span className='font-medium text-foreground'>Go/React internal platform</span>{' '}
+                integrated with BPJS APIs, running on a{' '}
+                <span className='font-medium text-foreground'>Proxmox VE cluster</span> I consolidated
+                from single-purpose servers. My recent freelance work has been in{' '}
+                <span className='font-medium text-foreground'>Java (Spring Boot 3)</span> and{' '}
+                <span className='font-medium text-foreground'>React</span>.
+            </p>
+            <p>
+                I&apos;m used to owning a system{' '}
                 <span className='font-medium text-foreground'>
-                    scalable, decoupled backend services
+                    end to end — database schema, API, frontend, CI/CD, and the server it runs on
                 </span>
-                .
-            </p>
-            <p>
-                Focused on backend solutions that are{' '}
-                <span className='font-medium text-foreground'>
-                    reliable, performant, and aligned with real-world business needs
-                </span>{' '}
-                — with a strong focus on deployment, observability, and maintainability.
+                . On the backend I lean on layered architecture, feature-based modules,
+                interface-based dependency inversion, and the transactional outbox pattern.
             </p>
         </section>
     );

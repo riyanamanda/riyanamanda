@@ -3,17 +3,18 @@ import {
     IconBrandInstagram,
     IconBrandLinkedin,
     IconBrandUpwork,
+    IconMail,
 } from '@tabler/icons-react';
 
 export const portfolio = {
     name: 'Riyan Amanda Nasution',
-    role: 'Backend-focused Fullstack Software Engineer',
-    bio: 'Experienced Software Engineer building scalable backend systems and modern web apps.',
+    bio: 'Backend-focused Fullstack Engineer building and running production web systems end to end — from database schema to the server it runs on.',
+    location: 'Palembang, Indonesia',
     stacks: [
         'Go',
         'Java (Spring Boot)',
-        'TypeScript',
         'React',
+        'TypeScript',
         'Tailwind',
         'PostgreSQL',
         'MySQL',
@@ -21,7 +22,9 @@ export const portfolio = {
         'RustFS',
         'RabbitMQ',
         'Docker',
-        'Proxmox',
+        'Proxmox VE',
+        'Nginx',
+        'GitHub Actions',
     ],
     socials: [
         {
@@ -47,6 +50,12 @@ export const portfolio = {
             name: 'Instagram',
             icon: IconBrandInstagram,
             url: 'https://www.instagram.com/riyan.amanda/',
+        },
+        {
+            id: '5',
+            name: 'Email',
+            icon: IconMail,
+            url: 'mailto:ryant.n92@gmail.com',
         },
     ],
 };

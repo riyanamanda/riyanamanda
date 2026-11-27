@@ -1,6 +1,6 @@
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { portfolio } from '@/data/portfolio';
-import { IconMenu2 } from '@tabler/icons-react';
+import { IconMapPin, IconMenu2 } from '@tabler/icons-react';
 import { Badge } from '../ui/badge';
 
 export default function Header() {
@@ -13,12 +13,18 @@ export default function Header() {
                             {portfolio.name}
                         </h1>
 
-                        <div className='inline-flex items-center gap-2.5 mt-3 bg-emerald-500/10 text-emerald-400 font-mono text-xs px-4 py-1 rounded-full border border-emerald-500/20'>
-                            <span className='relative flex h-2 w-2'>
-                                <span className='animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75'></span>
-                                <span className='relative inline-flex rounded-full h-2 w-2 bg-emerald-500'></span>
+                        <div className='flex flex-wrap items-center gap-x-4 gap-y-2 mt-3'>
+                            <div className='inline-flex items-center gap-2.5 bg-emerald-500/10 text-emerald-400 font-mono text-xs px-4 py-1 rounded-full border border-emerald-500/20'>
+                                <span className='relative flex h-2 w-2'>
+                                    <span className='animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75'></span>
+                                    <span className='relative inline-flex rounded-full h-2 w-2 bg-emerald-500'></span>
+                                </span>
+                                <span>Open to Remote Work / Relocation</span>
+                            </div>
+                            <span className='inline-flex items-center gap-1.5 font-mono text-xs text-muted-foreground'>
+                                <IconMapPin size={14} />
+                                {portfolio.location}
                             </span>
-                            <span>Open to Remote Work / Relocation</span>
                         </div>
 
                         <p className='font-medium text-sm sm:text-base text-muted-foreground mt-3 leading-relaxed'>
@@ -120,7 +126,7 @@ export default function Header() {
                 </nav>
             </div>
 
-            <div className='hidden md:flex items-center gap-6 pt-6'>
+            <div className='hidden md:flex flex-wrap items-center gap-x-6 gap-y-3 pt-6'>
                 {portfolio.socials.map((social) => (
                     <a
                         key={social.id}

@@ -27,6 +27,9 @@ export default function Project() {
                             />
                         </div>
                         <div className='sm:col-span-5 space-y-2'>
+                            <div className='text-xs font-mono font-medium uppercase text-muted-foreground/70'>
+                                {pro.period}
+                            </div>
                             <h3 className='font-semibold text-foreground text-base group-hover:text-primary transition-colors flex items-center justify-between'>
                                 <span>
                                     {pro.title} · {pro.company}

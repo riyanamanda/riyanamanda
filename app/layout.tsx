@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     },
 
     description:
-        'Fullstack Software Engineer specializing in backend development with Go and Java (Spring Boot). Explore my skills, projects, and experience. Open to remote or relocation roles.',
+        'Backend-focused Fullstack Engineer with 6+ years of experience in Go, Java (Spring Boot), and React. Explore my skills, projects, and experience. Based in Palembang, Indonesia; open to remote or relocation roles.',
 
     keywords: [
         'Riyan Amanda Nasution',
@@ -32,6 +32,7 @@ export const metadata: Metadata = {
         'Go Developer',
         'Golang',
         'Java Spring Boot',
+        'React Developer',
         'Software Engineer Portfolio',
     ],
 
@@ -45,7 +46,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: 'Riyan Amanda Nasution | Fullstack & Backend Software Engineer',
         description:
-            'Fullstack Software Engineer specializing in backend development with Go and Java (Spring Boot). Open to remote or relocation roles.',
+            'Backend-focused Fullstack Engineer with 6+ years of experience in Go, Java (Spring Boot), and React. Open to remote or relocation roles.',
         url: '/',
         siteName: 'Riyan Amanda Nasution Portfolio',
         locale: 'en_US',
@@ -64,7 +65,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Riyan Amanda Nasution | Fullstack & Backend Software Engineer',
         description:
-            'Fullstack Software Engineer specializing in backend development with Go and Java (Spring Boot).',
+            'Backend-focused Fullstack Engineer with 6+ years of experience in Go, Java (Spring Boot), and React.',
         images: ['/og-image.png'],
     },
 };
