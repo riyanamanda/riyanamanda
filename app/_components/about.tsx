@@ -1,6 +1,8 @@
 export default function About() {
     return (
-        <section id='about' className='space-y-4 text-sm leading-relaxed scroll-mt-20'>
+        <section
+            id='about'
+            className='space-y-4 text-sm leading-relaxed scroll-mt-20 motion-safe:animate-reveal [--reveal-delay:100ms]'>
             <p>
                 Hi there! I&apos;m a{' '}
                 <strong className='font-semibold text-foreground'>Fullstack Engineer</strong> with a

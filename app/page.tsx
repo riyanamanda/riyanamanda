@@ -15,7 +15,7 @@ export default function Home() {
                         <Experience />
                         <Project />
 
-                        <section className='space-y-6 scroll-mt-20 pb-10 md:pb-0'>
+                        <section className='space-y-6 scroll-mt-20 pb-10 md:pb-0 motion-safe:animate-reveal [--reveal-delay:400ms]'>
                             <blockquote className='mt-6 border-l-2 border-primary/60 pl-4 italic text-sm font-medium text-muted-foreground'>
                                 &ldquo;If you feel tired of studying, be prepared to accept the
                                 bitterness of ignorance.&rdquo;

@@ -2,10 +2,11 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { portfolio } from '@/data/portfolio';
 import { IconArrowUpRight, IconMapPin, IconMenu2 } from '@tabler/icons-react';
 import { Badge } from '../ui/badge';
+import SectionNav from './section-nav';
 
 export default function Header() {
     return (
-        <header className='w-full md:w-5/12 md:sticky md:top-20 md:h-[calc(100vh-10rem)] flex flex-col justify-between'>
+        <header className='w-full md:w-5/12 md:sticky md:top-20 md:h-[calc(100vh-10rem)] flex flex-col justify-between motion-safe:animate-reveal'>
             <div className='space-y-8 md:space-y-10'>
                 <div className='flex items-start justify-between gap-4'>
                     <div>
@@ -14,10 +15,10 @@ export default function Header() {
                         </h1>
 
                         <div className='flex flex-wrap items-center gap-x-4 gap-y-2 mt-3'>
-                            <div className='inline-flex items-center gap-2.5 bg-emerald-500/10 text-emerald-400 font-mono text-xs px-4 py-1 rounded-full border border-emerald-500/20'>
+                            <div className='inline-flex items-center gap-2.5 bg-lime-500/10 text-lime-400 font-mono text-xs px-4 py-1 rounded-full border border-lime-500/20'>
                                 <span className='relative flex h-2 w-2'>
-                                    <span className='animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75'></span>
-                                    <span className='relative inline-flex rounded-full h-2 w-2 bg-emerald-500'></span>
+                                    <span className='animate-ping absolute inline-flex h-full w-full rounded-full bg-lime-400 opacity-75'></span>
+                                    <span className='relative inline-flex rounded-full h-2 w-2 bg-lime-500'></span>
                                 </span>
                                 <span>Open to Remote Work / Relocation</span>
                             </div>
@@ -93,43 +94,7 @@ export default function Header() {
                     </div>
                 </div>
 
-                <nav className='hidden md:flex flex-col gap-3 font-mono text-xs text-muted-foreground pt-2'>
-                    <a
-                        href='#about'
-                        className='group flex items-center gap-2 w-fit hover:text-foreground transition-colors'>
-                        <span className='text-primary font-semibold'>01.</span>
-                        <span className='tracking-wider uppercase group-hover:underline underline-offset-4 decoration-primary/50'>
-                            About
-                        </span>
-                    </a>
-                    <a
-                        href='#experience'
-                        className='group flex items-center gap-2 w-fit hover:text-foreground transition-colors'>
-                        <span className='text-primary font-semibold'>02.</span>
-                        <span className='tracking-wider uppercase group-hover:underline underline-offset-4 decoration-primary/50'>
-                            Experience
-                        </span>
-                    </a>
-                    <a
-                        href='#project'
-                        className='group flex items-center gap-2 w-fit hover:text-foreground transition-colors'>
-                        <span className='text-primary font-semibold'>03.</span>
-                        <span className='tracking-wider uppercase group-hover:underline underline-offset-4 decoration-primary/50'>
-                            Projects
-                        </span>
-                    </a>
-                    <a
-                        href='https://www.scopus.com/authid/detail.uri?authorId=57223429913'
-                        target='_blank'
-                        rel='noopener noreferrer'
-                        className='group flex items-center gap-2 w-fit hover:text-foreground transition-colors'>
-                        <span className='text-primary font-semibold'>04.</span>
-                        <span className='tracking-wider uppercase group-hover:underline underline-offset-4 decoration-primary/50'>
-                            Journal
-                        </span>
-                        <IconArrowUpRight size={14} aria-hidden className='-ml-1' />
-                    </a>
-                </nav>
+                <SectionNav />
             </div>
 
             <div className='hidden md:flex flex-wrap items-center gap-x-6 gap-y-3 pt-6'>

@@ -3,7 +3,9 @@ import { experiences } from '@/data/experience';
 
 export default function Experience() {
     return (
-        <section id='experience' className='scroll-mt-20'>
+        <section
+            id='experience'
+            className='scroll-mt-20 motion-safe:animate-reveal [--reveal-delay:200ms]'>
             <h2 className='scroll-m-20 border-b pb-2 text-2xl font-semibold tracking-tight text-foreground first:mt-0'>
                 Experience
             </h2>
